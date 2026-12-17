@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Probal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Probal’s Portfolio</h1>
+    <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html" class="active">Contact</a></nav>
+  </header>
+
+  <main>
+    <section class="box form-box">
+      <h2>Contact me</h2>
+      <form onsubmit="alert('Thank you! Your message is submitted.'); return false;">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" required>
+
+        <label for="message">Message or feedback</label>
+        <textarea id="message" rows="4"></textarea>
+
+        <fieldset>
+          <legend>Interests</legend>
+          <label><input type="checkbox" name="interest"> Web Design</label>
+          <label><input type="checkbox" name="interest"> Programming</label>
+          <label><input type="checkbox" name="interest"> Database</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferred contact method</legend>
+          <label><input type="radio" name="contact" checked> Email</label>
+          <label><input type="radio" name="contact"> Phone</label>
+        </fieldset>
+
+        <label for="dept">Department</label>
+        <select id="dept">
+          <option>CSE</option>
+          <option>EEE</option>
+          <option>BBA</option>
+          <option>Civil</option>
+        </select>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button" onclick="alert('Hello! Thanks for visiting my portfolio.')">Alert</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Probal. All rights reserved.</p>
+  </footer>
+</body>
+</html>

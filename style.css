@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef4f4;
+  color: #1d2b33;
+  margin: 0;
+  line-height: 1.6;
+}
+header, footer {
+  background-color: #0f4c5c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  display: inline-block;
+}
+nav a:hover, .active {
+  background-color: #f4a63a;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+h2 {
+  color: #0f4c5c;
+}
+.hero, .box, .card {
+  background-color: white;
+  border: 1px solid #ccdddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.hero {
+  text-align: center;
+}
+.profile {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid #f4a63a;
+}
+.card {
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  max-width: 300px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #ccdddd;
+  padding: 10px;
+}
+th {
+  background-color: #0f4c5c;
+  color: white;
+}
+label {
+  display: block;
+  margin-top: 10px;
+}
+input[type="text"], input[type="email"], textarea, select {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+fieldset {
+  margin-top: 10px;
+}
+button, .btn {
+  background-color: #0f4c5c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  margin-top: 15px;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+}
